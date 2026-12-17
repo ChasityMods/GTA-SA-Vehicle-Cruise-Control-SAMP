@@ -4,7 +4,7 @@ A lightweight, standalone CLEO mod for Singleplayer and SA:MP 0.3.7-R5 that lets
 
 It is designed for realistic cruising, convoy driving, and cinematic video recording. It preserves the original GTA steering sharpness and suspension height while automatically disengaging when you brake, accelerate manually, exit the vehicle, crash, or launch off a ramp.
 
-🔗 **Official LibertyCity Page:** [Download & Video Preview on LibertyCity](https://libertycity.net)
+🔗 **Official LibertyCity Page:** [Download & Video Preview on LibertyCity](https://libertycity.net/files/gta-san-andreas/247869-vehicle-cruise-control-smooth-speed.html)
 
 ---
 
